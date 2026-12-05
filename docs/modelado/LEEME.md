@@ -8,6 +8,6 @@ Flujo corregido: ID de análisis + local de sesión + pasillo obligatorio + refe
 - 04_Diccionario: significado, tipos, nulabilidad, ejemplos y restricciones de los 115 campos de las 14 tablas físicas. Góndolas es opcional y se conserva por compatibilidad; sesiones es infraestructura de autenticación.
 - 05_SQL_referencia: creación para una BASE VACÍA y migraciones separadas. Para tu base ya creada, aplicar SOLO 02_Ubicacion_por_Analisis.sql o usar ejecutables/ACTUALIZAR_UBICACION.bat del backend. No volver a ejecutar la creación completa.
 
-La corrección se probó con PostgreSQL real, análisis sin registros de góndolas, autenticación y permisos. La actualización de tu REGOVA_BD requiere la contraseña del propietario, introducida localmente en el asistente; no fue aplicada por Codex. No se cambian cuentas ni contraseñas.
+La corrección se probó con PostgreSQL real, análisis sin registros de góndolas, autenticación y permisos. Para actualizar una base REGOVA_BD existente, ejecuta el asistente de migración e introduce localmente la contraseña del propietario de la base. La migración conserva las cuentas y sus contraseñas.
 
 Los identificadores se marcan con # en el MER. 1 significa exactamente uno, 0..1 opcional y 0..N ninguno o muchos; se leen en el extremo de cada entidad. PK y FK son claves del ML. Local.estado significa activo/inactivo, no región geográfica.
