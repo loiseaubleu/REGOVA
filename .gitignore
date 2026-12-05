@@ -1,0 +1,53 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backend local
+backend/.venv/
+backend/.venv-train/
+backend/data/
+**/__pycache__/
+**/.pytest_cache/
+work/
+
+# API PostgreSQL local
+backend/.env
+backend/storage/
+
+# Respaldos locales privados
+backend/backups/
+
+# Generated QA reports
+reports/
+.vitest/
+
+# Docker local
+/.env
+/docker-models/
+
+/.docker-build/
+
+# Configuracion Docker anterior y migraciones locales
+.env.docker
+backend/migrations/historico/
