@@ -27,6 +27,8 @@ Si agregas los pesos después de iniciar, ejecuta `docker compose -p regova-smok
 
 ## Recorrer el código
 
+La [muestra técnica y decisiones de desarrollo](docs/REGOVA-muestra-tecnica.md) describe mi aporte personal y recorre el algoritmo, el entrenamiento y la integración del sistema.
+
 - [Frontend](src/features/analysis/AnalysisFlow.tsx). Carga de la fotografía, delimitación de regiones y visualización del resultado.
 - [API](backend/app/api/routes.py). Recepción del formulario y consulta del análisis guardado.
 - [Servicio de análisis](backend/app/services/analysis.py). Validación, coordinación del procesamiento y persistencia.
